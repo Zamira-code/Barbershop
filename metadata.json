@@ -1,0 +1,6 @@
+{
+  "name": "Tokmok Barber Club",
+  "description": "Современный барбершоп в центре Токмака с онлайн-записью, прейскурантом услуг, выбором мастеров и личным кабинетом клиента.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
